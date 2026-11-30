@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T13:07:51.049052Z",
+  "generated_at": "2026-11-30T13:07:57.206963Z",
   "weights": {
     "precio": 0.4,
     "combustible": 0.3,
@@ -305,6 +305,9 @@
         "km": 71.8,
         "anio": 77.8
       },
+      "_trans_status": "AT",
+      "_fuel": 19.16,
+      "_fuel_status": "OK",
       "rank": 7,
       "ads": [
         {
@@ -320,7 +323,10 @@
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_997588-MLM122570955345_112026-E.webp",
           "transmission": "automatic",
           "brand": "Kia",
-          "group_id": "g-2d5d97f806"
+          "group_id": "g-2d5d97f806",
+          "_trans_status": "AT",
+          "_fuel": 19.16,
+          "_fuel_status": "OK"
         }
       ]
     },
