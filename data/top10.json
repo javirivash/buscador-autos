@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T13:07:20.262233Z",
+  "generated_at": "2026-12-01T13:07:26.291736Z",
   "weights": {
     "precio": 0.4,
     "combustible": 0.3,
@@ -305,6 +305,9 @@
         "km": 88.0,
         "anio": 11.1
       },
+      "_trans_status": "AT",
+      "_fuel": 16.3,
+      "_fuel_status": "OK",
       "rank": 7,
       "ads": [
         {
@@ -320,7 +323,10 @@
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_776191-MLM120948614786_112026-E.webp",
           "transmission": "automatic",
           "brand": "Mazda",
-          "group_id": "g-f20e7f608c"
+          "group_id": "g-f20e7f608c",
+          "_trans_status": "AT",
+          "_fuel": 16.3,
+          "_fuel_status": "OK"
         }
       ]
     },
