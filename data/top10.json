@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:07:12.319192Z",
+  "generated_at": "2026-12-04T13:07:18.971813Z",
   "weights": {
     "precio": 0.4,
     "combustible": 0.3,
@@ -305,6 +305,9 @@
         "km": 44.6,
         "anio": 22.2
       },
+      "_trans_status": "AT",
+      "_fuel": 27.3,
+      "_fuel_status": "OK",
       "rank": 7,
       "ads": [
         {
@@ -320,7 +323,10 @@
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_849207-MLM122385184285_112026-E-toyota-prius-c-15-hybrid.webp",
           "transmission": "automatic",
           "brand": "Toyota",
-          "group_id": "g-ef553c8dcc"
+          "group_id": "g-ef553c8dcc",
+          "_trans_status": "AT",
+          "_fuel": 27.3,
+          "_fuel_status": "OK"
         }
       ]
     },
