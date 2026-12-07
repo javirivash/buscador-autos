@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T13:07:50.312083Z",
+  "generated_at": "2026-12-07T13:07:55.689813Z",
   "weights": {
     "precio": 0.4,
     "combustible": 0.3,
     "km": 0.2,
     "anio": 0.1
   },
-  "total_count": 25,
+  "total_count": 29,
   "cars": [
     {
       "id": "ml-3496683411",
@@ -19,14 +19,14 @@
       "source": "mercadolibre",
       "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3496683411-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=25&type=item&tracking_id=f8e867df-9bd6-450f-bfa1-ca447952fc38&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3496683411-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=22&type=item&tracking_id=b24d7904-bf9f-48ae-89c9-633b723e5590&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_866396-MLM117670510003_092026-E-toyota-prius-c-15-hybrid.webp",
       "group_id": "g-6ba9e51102",
-      "_score": 57.7,
+      "_score": 54.3,
       "_components": {
-        "precio": 40.5,
+        "precio": 27.3,
         "combustible": 99.5,
-        "km": 41.3,
+        "km": 50.9,
         "anio": 33.3
       },
       "_trans_status": "AT",
@@ -43,7 +43,7 @@
           "mileage": "81,983 Km",
           "location": "Atotonilco El Alto - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-3496683411-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=25&type=item&tracking_id=f8e867df-9bd6-450f-bfa1-ca447952fc38&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-3496683411-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=22&type=item&tracking_id=b24d7904-bf9f-48ae-89c9-633b723e5590&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_866396-MLM117670510003_092026-E-toyota-prius-c-15-hybrid.webp",
           "transmission": "automatic",
           "brand": "Toyota",
@@ -51,6 +51,46 @@
           "_trans_status": "AT",
           "_fuel": 27.23,
           "_fuel_status": "OK"
+        }
+      ]
+    },
+    {
+      "id": "ml-3790793779",
+      "title": "Hyundai Elantra 2017 2.0 Limited Tech Navi At",
+      "price": "$179,900",
+      "price_int": 179900,
+      "year": "2017",
+      "mileage": "138,000 Km",
+      "location": "Tlajomulco De Zúñiga - Jalisco",
+      "source": "mercadolibre",
+      "brand": "Hyundai",
+      "transmission": "automatic",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3790793779-hyundai-elantra-2017-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=44&type=item&tracking_id=cbf90b92-f7d5-4090-9681-fc516cb8fb03&overlay_label_capability=not_apply&sid=search",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_856334-MLM121993246073_112026-E-hyundai-elantra-2017.webp",
+      "group_id": "g-247461e9a7",
+      "_score": 51.5,
+      "_components": {
+        "precio": 100.0,
+        "combustible": 38.4,
+        "km": 0.0,
+        "anio": 0.0
+      },
+      "rank": 2,
+      "ads": [
+        {
+          "id": "ml-3790793779",
+          "title": "Hyundai Elantra 2017 2.0 Limited Tech Navi At",
+          "price": "$179,900",
+          "price_int": 179900,
+          "year": "2017",
+          "mileage": "138,000 Km",
+          "location": "Tlajomulco De Zúñiga - Jalisco",
+          "source": "mercadolibre",
+          "link": "https://auto.mercadolibre.com.mx/MLM-3790793779-hyundai-elantra-2017-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=44&type=item&tracking_id=cbf90b92-f7d5-4090-9681-fc516cb8fb03&overlay_label_capability=not_apply&sid=search",
+          "image": "https://http2.mlstatic.com/D_Q_NP_2X_856334-MLM121993246073_112026-E-hyundai-elantra-2017.webp",
+          "transmission": "automatic",
+          "brand": "Hyundai",
+          "group_id": "g-247461e9a7"
         }
       ]
     },
@@ -65,20 +105,20 @@
       "source": "mercadolibre",
       "brand": "Mazda",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6501760126-mazda-mazda-2-15-i-touring-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=40&type=item&tracking_id=355d38e6-3474-422d-a0a8-2471460a324a&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6501760126-mazda-mazda-2-15-i-touring-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=6&type=item&tracking_id=f2f968ad-de75-4d3a-aa15-90614ef20362&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_608985-MLM122316292785_112026-E-mazda-mazda-2-15-i-touring-at.webp",
       "group_id": "g-2effa09b3a",
-      "_score": 53.8,
+      "_score": 47.7,
       "_components": {
-        "precio": 58.7,
+        "precio": 39.6,
         "combustible": 50.8,
-        "km": 53.3,
+        "km": 60.9,
         "anio": 44.4
       },
       "_trans_status": "AT",
       "_fuel": 20.2,
       "_fuel_status": "OK",
-      "rank": 2,
+      "rank": 3,
       "ads": [
         {
           "id": "ml-6501760126",
@@ -89,197 +129,13 @@
           "mileage": "71,000 Km",
           "location": "Guadalajara - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-6501760126-mazda-mazda-2-15-i-touring-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=40&type=item&tracking_id=355d38e6-3474-422d-a0a8-2471460a324a&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-6501760126-mazda-mazda-2-15-i-touring-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=6&type=item&tracking_id=f2f968ad-de75-4d3a-aa15-90614ef20362&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_608985-MLM122316292785_112026-E-mazda-mazda-2-15-i-touring-at.webp",
           "transmission": "automatic",
           "brand": "Mazda",
           "group_id": "g-2effa09b3a",
           "_trans_status": "AT",
           "_fuel": 20.2,
-          "_fuel_status": "OK"
-        }
-      ]
-    },
-    {
-      "id": "ml-6653864712",
-      "title": "Hyundai Tucson 2017 2.0 Gls At",
-      "price": "$215,000",
-      "price_int": 215000,
-      "year": "2017",
-      "mileage": "60,000 Km",
-      "location": "Zapopan - Jalisco",
-      "source": "mercadolibre",
-      "brand": "Hyundai",
-      "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6653864712-hyundai-tucson-2017-roja-impecable-1-duena-factura-origina-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=item&tracking_id=4f253b9d-c989-44e5-9d24-895e4466c795&overlay_label_capability=not_apply&sid=search",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_855252-MLM113065597182_072026-E-hyundai-tucson-2017-roja-impecable-1-duena-factura-origina.webp",
-      "group_id": "g-c01f152e95",
-      "_score": 52.7,
-      "_components": {
-        "precio": 90.1,
-        "combustible": 12.2,
-        "km": 65.2,
-        "anio": 0.0
-      },
-      "_trans_status": "AT",
-      "_fuel": 14.62,
-      "_fuel_status": "OK",
-      "rank": 3,
-      "ads": [
-        {
-          "id": "ml-6653864712",
-          "title": "Hyundai Tucson 2017 2.0 Gls At",
-          "price": "$215,000",
-          "price_int": 215000,
-          "year": "2017",
-          "mileage": "60,000 Km",
-          "location": "Zapopan - Jalisco",
-          "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-6653864712-hyundai-tucson-2017-roja-impecable-1-duena-factura-origina-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=item&tracking_id=4f253b9d-c989-44e5-9d24-895e4466c795&overlay_label_capability=not_apply&sid=search",
-          "image": "https://http2.mlstatic.com/D_Q_NP_2X_855252-MLM113065597182_072026-E-hyundai-tucson-2017-roja-impecable-1-duena-factura-origina.webp",
-          "transmission": "automatic",
-          "brand": "Hyundai",
-          "group_id": "g-c01f152e95",
-          "_trans_status": "AT",
-          "_fuel": 14.62,
-          "_fuel_status": "OK"
-        }
-      ]
-    },
-    {
-      "id": "ml-3826854033",
-      "title": "Kia Sorento 2017 2.4 Lx At",
-      "price": "$209,000",
-      "price_int": 209000,
-      "year": "2017",
-      "mileage": "77,000 Km",
-      "location": "Zapopan - Jalisco",
-      "source": "mercadolibre",
-      "brand": "Kia",
-      "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3826854033-kia-sorento-24-lx-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=24&type=item&tracking_id=17837f86-e208-4cf4-bf2c-6471c952a606&overlay_label_capability=not_apply&sid=search",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_682963-MLM121959398371_112026-E-kia-sorento-24-lx-at.webp",
-      "group_id": "g-b8fb197270",
-      "_score": 52.0,
-      "_components": {
-        "precio": 100.0,
-        "combustible": 8.9,
-        "km": 46.7,
-        "anio": 0.0
-      },
-      "_trans_status": "AT",
-      "_fuel": 14.15,
-      "_fuel_status": "OK",
-      "rank": 4,
-      "ads": [
-        {
-          "id": "ml-3826854033",
-          "title": "Kia Sorento 2017 2.4 Lx At",
-          "price": "$209,000",
-          "price_int": 209000,
-          "year": "2017",
-          "mileage": "77,000 Km",
-          "location": "Zapopan - Jalisco",
-          "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-3826854033-kia-sorento-24-lx-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=24&type=item&tracking_id=17837f86-e208-4cf4-bf2c-6471c952a606&overlay_label_capability=not_apply&sid=search",
-          "image": "https://http2.mlstatic.com/D_Q_NP_2X_682963-MLM121959398371_112026-E-kia-sorento-24-lx-at.webp",
-          "transmission": "automatic",
-          "brand": "Kia",
-          "group_id": "g-b8fb197270",
-          "_trans_status": "AT",
-          "_fuel": 14.15,
-          "_fuel_status": "OK"
-        }
-      ]
-    },
-    {
-      "id": "ml-6674956020",
-      "title": "Mazda Mazda 6 2018 2.5 I Grand Touring At",
-      "price": "$230,000",
-      "price_int": 230000,
-      "year": "2018",
-      "mileage": "41,200 Km",
-      "location": "Guadalajara - Jalisco",
-      "source": "mercadolibre",
-      "brand": "Mazda",
-      "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6674956020-mazda-mazda-6-25-i-grand-touring-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=28&type=item&tracking_id=e8909445-a94a-451d-a0d3-38c5b54f5e78&overlay_label_capability=not_apply&sid=search",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_776191-MLM120948614786_112026-E-mazda-mazda-6-25-i-grand-touring-at.webp",
-      "group_id": "g-f20e7f608c",
-      "_score": 51.5,
-      "_components": {
-        "precio": 65.3,
-        "combustible": 23.8,
-        "km": 85.7,
-        "anio": 11.1
-      },
-      "_trans_status": "AT",
-      "_fuel": 16.3,
-      "_fuel_status": "OK",
-      "rank": 5,
-      "ads": [
-        {
-          "id": "ml-6674956020",
-          "title": "Mazda Mazda 6 2018 2.5 I Grand Touring At",
-          "price": "$230,000",
-          "price_int": 230000,
-          "year": "2018",
-          "mileage": "41,200 Km",
-          "location": "Guadalajara - Jalisco",
-          "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-6674956020-mazda-mazda-6-25-i-grand-touring-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=28&type=item&tracking_id=e8909445-a94a-451d-a0d3-38c5b54f5e78&overlay_label_capability=not_apply&sid=search",
-          "image": "https://http2.mlstatic.com/D_Q_NP_2X_776191-MLM120948614786_112026-E-mazda-mazda-6-25-i-grand-touring-at.webp",
-          "transmission": "automatic",
-          "brand": "Mazda",
-          "group_id": "g-f20e7f608c",
-          "_trans_status": "AT",
-          "_fuel": 16.3,
-          "_fuel_status": "OK"
-        }
-      ]
-    },
-    {
-      "id": "ml-6347776280",
-      "title": "Mazda Mazda 6 2017 2.5 I Sport At",
-      "price": "$214,500",
-      "price_int": 214500,
-      "year": "2017",
-      "mileage": "92,000 Km",
-      "location": "Guadalajara - Jalisco",
-      "source": "mercadolibre",
-      "brand": "Mazda",
-      "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6347776280-mazda-mazda-6-25-i-sport-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=14&type=item&tracking_id=e8909445-a94a-451d-a0d3-38c5b54f5e78&overlay_label_capability=not_apply&sid=search",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_843715-MLM117658398276_102026-E-mazda-mazda-6-25-i-sport-at.webp",
-      "group_id": "g-b7b170498f",
-      "_score": 49.6,
-      "_components": {
-        "precio": 90.9,
-        "combustible": 23.8,
-        "km": 30.4,
-        "anio": 0.0
-      },
-      "_trans_status": "AT",
-      "_fuel": 16.3,
-      "_fuel_status": "OK",
-      "rank": 6,
-      "ads": [
-        {
-          "id": "ml-6347776280",
-          "title": "Mazda Mazda 6 2017 2.5 I Sport At",
-          "price": "$214,500",
-          "price_int": 214500,
-          "year": "2017",
-          "mileage": "92,000 Km",
-          "location": "Guadalajara - Jalisco",
-          "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-6347776280-mazda-mazda-6-25-i-sport-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=14&type=item&tracking_id=e8909445-a94a-451d-a0d3-38c5b54f5e78&overlay_label_capability=not_apply&sid=search",
-          "image": "https://http2.mlstatic.com/D_Q_NP_2X_843715-MLM117658398276_102026-E-mazda-mazda-6-25-i-sport-at.webp",
-          "transmission": "automatic",
-          "brand": "Mazda",
-          "group_id": "g-b7b170498f",
-          "_trans_status": "AT",
-          "_fuel": 16.3,
           "_fuel_status": "OK"
         }
       ]
@@ -295,20 +151,20 @@
       "source": "mercadolibre",
       "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3856188867-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=41&type=item&tracking_id=f8e867df-9bd6-450f-bfa1-ca447952fc38&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3856188867-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=38&type=item&tracking_id=b24d7904-bf9f-48ae-89c9-633b723e5590&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_849207-MLM122385184285_112026-E-toyota-prius-c-15-hybrid.webp",
       "group_id": "g-ef553c8dcc",
-      "_score": 48.1,
+      "_score": 47.6,
       "_components": {
-        "precio": 17.4,
+        "precio": 11.7,
         "combustible": 100.0,
-        "km": 44.6,
+        "km": 53.6,
         "anio": 22.2
       },
       "_trans_status": "AT",
       "_fuel": 27.3,
       "_fuel_status": "OK",
-      "rank": 7,
+      "rank": 4,
       "ads": [
         {
           "id": "ml-3856188867",
@@ -319,7 +175,7 @@
           "mileage": "79,000 Km",
           "location": "Zapopan - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-3856188867-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=41&type=item&tracking_id=f8e867df-9bd6-450f-bfa1-ca447952fc38&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-3856188867-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=38&type=item&tracking_id=b24d7904-bf9f-48ae-89c9-633b723e5590&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_849207-MLM122385184285_112026-E-toyota-prius-c-15-hybrid.webp",
           "transmission": "automatic",
           "brand": "Toyota",
@@ -327,6 +183,46 @@
           "_trans_status": "AT",
           "_fuel": 27.3,
           "_fuel_status": "OK"
+        }
+      ]
+    },
+    {
+      "id": "ml-6289944008",
+      "title": "Kia K3 2026 1.6 L Sedan At",
+      "price": "$264,376",
+      "price_int": 264376,
+      "year": "2026",
+      "mileage": "34,330 Km",
+      "location": "Zapopan - Jalisco",
+      "source": "mercadolibre",
+      "brand": "Kia",
+      "transmission": "automatic",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6289944008-kia-k3-2026-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=48&type=item&tracking_id=5b941b01-60df-4abd-8c6c-5716c0d70ced&overlay_label_capability=not_apply&sid=search",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_687897-MLM119688410607_102026-E-kia-k3-2026.webp",
+      "group_id": "g-f727aefa2b",
+      "_score": 44.2,
+      "_components": {
+        "precio": 5.7,
+        "combustible": 43.6,
+        "km": 94.2,
+        "anio": 100.0
+      },
+      "rank": 5,
+      "ads": [
+        {
+          "id": "ml-6289944008",
+          "title": "Kia K3 2026 1.6 L Sedan At",
+          "price": "$264,376",
+          "price_int": 264376,
+          "year": "2026",
+          "mileage": "34,330 Km",
+          "location": "Zapopan - Jalisco",
+          "source": "mercadolibre",
+          "link": "https://auto.mercadolibre.com.mx/MLM-6289944008-kia-k3-2026-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=48&type=item&tracking_id=5b941b01-60df-4abd-8c6c-5716c0d70ced&overlay_label_capability=not_apply&sid=search",
+          "image": "https://http2.mlstatic.com/D_Q_NP_2X_687897-MLM119688410607_102026-E-kia-k3-2026.webp",
+          "transmission": "automatic",
+          "brand": "Kia",
+          "group_id": "g-f727aefa2b"
         }
       ]
     },
@@ -341,20 +237,20 @@
       "source": "mercadolibre",
       "brand": "Kia",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6665925770-kia-k3-2024-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=item&tracking_id=c92d9076-eec2-428c-af9d-2f360d40ffa9&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6665925770-kia-k3-2024-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=8&type=item&tracking_id=4bcad8d6-8af9-4596-91fb-06c835d1d58d&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_997588-MLM122570955345_112026-E-kia-k3-2024.webp",
       "group_id": "g-2d5d97f806",
-      "_score": 47.0,
+      "_score": 43.9,
       "_components": {
-        "precio": 32.2,
+        "precio": 21.8,
         "combustible": 43.6,
-        "km": 66.2,
+        "km": 71.8,
         "anio": 77.8
       },
       "_trans_status": "AT",
       "_fuel": 19.16,
       "_fuel_status": "OK",
-      "rank": 8,
+      "rank": 6,
       "ads": [
         {
           "id": "ml-6665925770",
@@ -365,13 +261,105 @@
           "mileage": "59,067 Km",
           "location": "Zapopan - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-6665925770-kia-k3-2024-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=2&type=item&tracking_id=c92d9076-eec2-428c-af9d-2f360d40ffa9&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-6665925770-kia-k3-2024-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=8&type=item&tracking_id=4bcad8d6-8af9-4596-91fb-06c835d1d58d&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_997588-MLM122570955345_112026-E-kia-k3-2024.webp",
           "transmission": "automatic",
           "brand": "Kia",
           "group_id": "g-2d5d97f806",
           "_trans_status": "AT",
           "_fuel": 19.16,
+          "_fuel_status": "OK"
+        }
+      ]
+    },
+    {
+      "id": "ml-6674956020",
+      "title": "Mazda Mazda 6 2018 2.5 I Grand Touring At",
+      "price": "$230,000",
+      "price_int": 230000,
+      "year": "2018",
+      "mileage": "41,200 Km",
+      "location": "Guadalajara - Jalisco",
+      "source": "mercadolibre",
+      "brand": "Mazda",
+      "transmission": "automatic",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6674956020-mazda-mazda-6-25-i-grand-touring-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=28&type=item&tracking_id=929a944d-57d8-48e5-8ff7-b086a92673a0&overlay_label_capability=not_apply&sid=search",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_776191-MLM120948614786_112026-E-mazda-mazda-6-25-i-grand-touring-at.webp",
+      "group_id": "g-f20e7f608c",
+      "_score": 43.5,
+      "_components": {
+        "precio": 44.1,
+        "combustible": 23.8,
+        "km": 88.0,
+        "anio": 11.1
+      },
+      "_trans_status": "AT",
+      "_fuel": 16.3,
+      "_fuel_status": "OK",
+      "rank": 7,
+      "ads": [
+        {
+          "id": "ml-6674956020",
+          "title": "Mazda Mazda 6 2018 2.5 I Grand Touring At",
+          "price": "$230,000",
+          "price_int": 230000,
+          "year": "2018",
+          "mileage": "41,200 Km",
+          "location": "Guadalajara - Jalisco",
+          "source": "mercadolibre",
+          "link": "https://auto.mercadolibre.com.mx/MLM-6674956020-mazda-mazda-6-25-i-grand-touring-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=28&type=item&tracking_id=929a944d-57d8-48e5-8ff7-b086a92673a0&overlay_label_capability=not_apply&sid=search",
+          "image": "https://http2.mlstatic.com/D_Q_NP_2X_776191-MLM120948614786_112026-E-mazda-mazda-6-25-i-grand-touring-at.webp",
+          "transmission": "automatic",
+          "brand": "Mazda",
+          "group_id": "g-f20e7f608c",
+          "_trans_status": "AT",
+          "_fuel": 16.3,
+          "_fuel_status": "OK"
+        }
+      ]
+    },
+    {
+      "id": "ml-6653864712",
+      "title": "Hyundai Tucson 2017 2.0 Gls At",
+      "price": "$215,000",
+      "price_int": 215000,
+      "year": "2017",
+      "mileage": "60,000 Km",
+      "location": "Zapopan - Jalisco",
+      "source": "mercadolibre",
+      "brand": "Hyundai",
+      "transmission": "automatic",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6653864712-hyundai-tucson-2017-roja-impecable-1-duena-factura-origina-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=38&type=item&tracking_id=802ca639-87a3-40ca-a4ec-838a7853bbe7&overlay_label_capability=not_apply&sid=search",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_855252-MLM113065597182_072026-E-hyundai-tucson-2017-roja-impecable-1-duena-factura-origina.webp",
+      "group_id": "g-c01f152e95",
+      "_score": 42.2,
+      "_components": {
+        "precio": 60.8,
+        "combustible": 12.2,
+        "km": 70.9,
+        "anio": 0.0
+      },
+      "_trans_status": "AT",
+      "_fuel": 14.62,
+      "_fuel_status": "OK",
+      "rank": 8,
+      "ads": [
+        {
+          "id": "ml-6653864712",
+          "title": "Hyundai Tucson 2017 2.0 Gls At",
+          "price": "$215,000",
+          "price_int": 215000,
+          "year": "2017",
+          "mileage": "60,000 Km",
+          "location": "Zapopan - Jalisco",
+          "source": "mercadolibre",
+          "link": "https://auto.mercadolibre.com.mx/MLM-6653864712-hyundai-tucson-2017-roja-impecable-1-duena-factura-origina-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=38&type=item&tracking_id=802ca639-87a3-40ca-a4ec-838a7853bbe7&overlay_label_capability=not_apply&sid=search",
+          "image": "https://http2.mlstatic.com/D_Q_NP_2X_855252-MLM113065597182_072026-E-hyundai-tucson-2017-roja-impecable-1-duena-factura-origina.webp",
+          "transmission": "automatic",
+          "brand": "Hyundai",
+          "group_id": "g-c01f152e95",
+          "_trans_status": "AT",
+          "_fuel": 14.62,
           "_fuel_status": "OK"
         }
       ]
@@ -390,9 +378,9 @@
       "link": "https://auto.mercadolibre.com.mx/MLM-3387771987-kia-k3-16-l-sedan-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=19&type=item&tracking_id=1b7d810c-9fd5-4cac-ab6a-fe81422dfd43&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_702333-MLM116674889251_082026-E.webp",
       "group_id": "g-a2da9dd941",
-      "_score": 41.2,
+      "_score": 41.1,
       "_components": {
-        "precio": 0.8,
+        "precio": 0.6,
         "combustible": 43.6,
         "km": 100.0,
         "anio": 77.8
@@ -436,11 +424,11 @@
       "link": "https://auto.mercadolibre.com.mx/MLM-6112502310-kia-k3-16-l-sedan-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=24&type=item&tracking_id=1b7d810c-9fd5-4cac-ab6a-fe81422dfd43&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_972323-MLM116839347909_082026-E.webp",
       "group_id": "g-9e0ac000e3",
-      "_score": 41.0,
+      "_score": 40.9,
       "_components": {
-        "precio": 0.8,
+        "precio": 0.6,
         "combustible": 43.6,
-        "km": 98.9,
+        "km": 99.1,
         "anio": 77.8
       },
       "_trans_status": "AT",
