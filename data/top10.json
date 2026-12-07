@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T13:07:55.689813Z",
+  "generated_at": "2026-12-07T13:08:02.308906Z",
   "weights": {
     "precio": 0.4,
     "combustible": 0.3,
@@ -75,6 +75,9 @@
         "km": 0.0,
         "anio": 0.0
       },
+      "_trans_status": "AT",
+      "_fuel": 18.41,
+      "_fuel_status": "OK",
       "rank": 2,
       "ads": [
         {
@@ -90,7 +93,10 @@
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_856334-MLM121993246073_112026-E-hyundai-elantra-2017.webp",
           "transmission": "automatic",
           "brand": "Hyundai",
-          "group_id": "g-247461e9a7"
+          "group_id": "g-247461e9a7",
+          "_trans_status": "AT",
+          "_fuel": 18.41,
+          "_fuel_status": "OK"
         }
       ]
     },
@@ -207,6 +213,9 @@
         "km": 94.2,
         "anio": 100.0
       },
+      "_trans_status": "AT",
+      "_fuel": 19.16,
+      "_fuel_status": "OK",
       "rank": 5,
       "ads": [
         {
@@ -222,7 +231,10 @@
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_687897-MLM119688410607_102026-E-kia-k3-2026.webp",
           "transmission": "automatic",
           "brand": "Kia",
-          "group_id": "g-f727aefa2b"
+          "group_id": "g-f727aefa2b",
+          "_trans_status": "AT",
+          "_fuel": 19.16,
+          "_fuel_status": "OK"
         }
       ]
     },
