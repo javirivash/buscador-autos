@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T13:08:38.496300Z",
+  "generated_at": "2026-12-09T13:08:45.222277Z",
   "weights": {
     "precio": 0.4,
     "combustible": 0.3,
@@ -121,6 +121,9 @@
         "km": 61.8,
         "anio": 22.2
       },
+      "_trans_status": "AT",
+      "_fuel": 19.0,
+      "_fuel_status": "OK",
       "rank": 3,
       "ads": [
         {
@@ -136,7 +139,10 @@
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_773542-MLM118699687594_102026-E-mazda-mazda-2-15-i-grand-touring-at.webp",
           "transmission": "automatic",
           "brand": "Mazda",
-          "group_id": "g-8d5a88fd3d"
+          "group_id": "g-8d5a88fd3d",
+          "_trans_status": "AT",
+          "_fuel": 19.0,
+          "_fuel_status": "OK"
         }
       ]
     },
