@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T13:08:09.845416Z",
+  "generated_at": "2026-12-11T13:07:31.391788Z",
   "criterios": {
     "marcas": [
       "Toyota",
@@ -36,7 +36,7 @@
       "source": "mercadolibre",
       "brand": "Hyundai",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3790793779-hyundai-elantra-2017-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=33&type=item&tracking_id=333ebd6c-46a6-4ff9-940f-6453da12f706&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3790793779-hyundai-elantra-2017-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=33&type=item&tracking_id=641be49e-d84c-4fc5-95df-897a081f6ef0&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_856334-MLM121993246073_112026-E-hyundai-elantra-2017.webp",
       "group_id": "g-247461e9a7",
       "_score": 51.5,
@@ -61,12 +61,12 @@
       "source": "mercadolibre",
       "brand": "Kia",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3826854033-kia-sorento-24-lx-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=29&type=item&tracking_id=b27167df-aa6f-4901-bae0-24471970502e&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3826854033-kia-sorento-24-lx-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=27&type=item&tracking_id=9158785c-80eb-4bda-98c9-450d6e7953fa&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_682963-MLM121959398371_112026-E-kia-sorento-24-lx-at.webp",
       "group_id": "g-b8fb197270",
-      "_score": 40.8,
+      "_score": 40.9,
       "_components": {
-        "precio": 67.5,
+        "precio": 67.7,
         "combustible": 8.9,
         "km": 55.5,
         "anio": 0.0
@@ -86,12 +86,12 @@
       "source": "mercadolibre",
       "brand": "Mazda",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6347776280-mazda-mazda-6-25-i-sport-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=14&type=item&tracking_id=3657fd1e-ab02-48c2-bab5-a4f3514128f0&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6347776280-mazda-mazda-6-25-i-sport-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=14&type=item&tracking_id=03e72c2a-713e-4e27-9090-223d751a7b62&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_843715-MLM117658398276_102026-E-mazda-mazda-6-25-i-sport-at.webp",
       "group_id": "g-b7b170498f",
       "_score": 40.1,
       "_components": {
-        "precio": 61.4,
+        "precio": 61.6,
         "combustible": 23.8,
         "km": 41.8,
         "anio": 0.0
@@ -114,9 +114,9 @@
       "link": "https://auto.mercadolibre.com.mx/MLM-6490627530-mazda-mazda-2-15-i-grand-touring-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=35&type=item&tracking_id=042060f0-e358-4f02-9b55-7a96128c7a3c&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_773542-MLM118699687594_102026-E-mazda-mazda-2-15-i-grand-touring-at.webp",
       "group_id": "g-8d5a88fd3d",
-      "_score": 49.7,
+      "_score": 49.8,
       "_components": {
-        "precio": 55.8,
+        "precio": 56.0,
         "combustible": 42.5,
         "km": 61.8,
         "anio": 22.2
@@ -136,12 +136,12 @@
       "source": "mercadolibre",
       "brand": "Mazda",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6556403544-mazda-cx-3-20-i-grand-touring-2wd-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=48&type=item&tracking_id=9e045580-adb4-435b-851d-de2b3e98e206&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6556403544-mazda-cx-3-20-i-grand-touring-2wd-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=47&type=item&tracking_id=dd348f16-7096-4876-9e42-0093a2630c73&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_706472-MLM121113706688_122026-E-mazda-cx-3-20-i-grand-touring-2wd-at.webp",
       "group_id": "g-bbd55263bf",
-      "_score": 38.5,
+      "_score": 38.6,
       "_components": {
-        "precio": 53.0,
+        "precio": 53.3,
         "combustible": 32.1,
         "km": 38.2,
         "anio": 0.0
@@ -161,12 +161,12 @@
       "source": "mercadolibre",
       "brand": "Kia",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3878861203-kia-sportage-20-ex-l-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=35&type=item&tracking_id=09f7841f-c1cc-43f9-ab84-682704ea09e0&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3878861203-kia-sportage-20-ex-l-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=22&type=item&tracking_id=d5d87859-5370-4165-b036-1387119f89c4&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_629968-MLM113776926787_062026-E-kia-sportage-20-ex-l-at.webp",
       "group_id": "g-08c50f5df7",
-      "_score": 29.5,
+      "_score": 29.6,
       "_components": {
-        "precio": 44.6,
+        "precio": 45.0,
         "combustible": 13.2,
         "km": 38.2,
         "anio": 0.0
@@ -186,12 +186,12 @@
       "source": "mercadolibre",
       "brand": "Mazda",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6674956020-mazda-mazda-6-25-i-grand-touring-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=29&type=item&tracking_id=3657fd1e-ab02-48c2-bab5-a4f3514128f0&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6674956020-mazda-mazda-6-25-i-grand-touring-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=29&type=item&tracking_id=03e72c2a-713e-4e27-9090-223d751a7b62&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_776191-MLM120948614786_112026-E-mazda-mazda-6-25-i-grand-touring-at.webp",
       "group_id": "g-f20e7f608c",
-      "_score": 43.5,
+      "_score": 43.6,
       "_components": {
-        "precio": 44.1,
+        "precio": 44.4,
         "combustible": 23.8,
         "km": 88.0,
         "anio": 11.1
@@ -211,12 +211,12 @@
       "source": "mercadolibre",
       "brand": "Mazda",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6501760126-mazda-mazda-2-15-i-touring-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=6&type=item&tracking_id=48e9aaa4-9397-4496-a5a7-5e3562589ff8&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6501760126-mazda-mazda-2-15-i-touring-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=item&tracking_id=b2a1d7bd-603c-4ea7-843a-0cf55da2a1d8&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_608985-MLM122316292785_112026-E-mazda-mazda-2-15-i-touring-at.webp",
       "group_id": "g-2effa09b3a",
-      "_score": 47.7,
+      "_score": 47.9,
       "_components": {
-        "precio": 39.6,
+        "precio": 40.0,
         "combustible": 50.8,
         "km": 60.9,
         "anio": 44.4
@@ -236,12 +236,12 @@
       "source": "mercadolibre",
       "brand": "Hyundai",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3727399165-hyundai-tucson-20-gls-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=48&type=item&tracking_id=09f143ae-a007-40a1-a631-627d3e5017fb&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3727399165-hyundai-tucson-20-gls-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=41&type=item&tracking_id=0892be13-0cc0-4929-a60c-ce64ee8da3e8&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_967537-MLM118403802353_092026-E-hyundai-tucson-20-gls-at.webp",
       "group_id": "g-7733954c32",
-      "_score": 28.8,
+      "_score": 28.9,
       "_components": {
-        "precio": 34.0,
+        "precio": 34.4,
         "combustible": 12.3,
         "km": 51.8,
         "anio": 11.1
@@ -264,9 +264,9 @@
       "link": "https://www.seminuevos.com/vehicle/autos-mazda-cx_3-guadalajara-2019/4806943",
       "image": "https://images.latamautos.com/thumbs/w/sm/ptx_migration_mexico/2026617/4806943/o_o/pt_4806943_1781729864817.jpeg",
       "group_id": "g-ac7f04f2db",
-      "_score": 32.7,
+      "_score": 32.8,
       "_components": {
-        "precio": 33.5,
+        "precio": 33.9,
         "combustible": 30.7,
         "km": 39.1,
         "anio": 22.2
@@ -286,12 +286,12 @@
       "source": "mercadolibre",
       "brand": "Hyundai",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3522600077-hyundai-creta-16-gls-premium-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=41&type=item&tracking_id=8e608d19-9afc-40b4-a7b7-684163401b36&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3522600077-hyundai-creta-16-gls-premium-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=33&type=item&tracking_id=04f72791-1654-4589-af83-87b0aa5d5f3f&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_720151-MLM117962544017_092026-E-hyundai-creta-16-gls-premium-at.webp",
       "group_id": "g-9e7ff55d28",
-      "_score": 32.5,
+      "_score": 32.6,
       "_components": {
-        "precio": 32.9,
+        "precio": 33.3,
         "combustible": 21.7,
         "km": 47.3,
         "anio": 33.3
@@ -311,12 +311,12 @@
       "source": "mercadolibre",
       "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3496683411-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=23&type=item&tracking_id=c154e70f-473e-430b-81ea-2971f55ee186&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3496683411-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=11&type=item&tracking_id=fe94f5a5-7b64-4875-bc6b-a9b4c8cd9f54&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_866396-MLM117670510003_092026-E-toyota-prius-c-15-hybrid.webp",
       "group_id": "g-6ba9e51102",
-      "_score": 54.3,
+      "_score": 54.5,
       "_components": {
-        "precio": 27.3,
+        "precio": 27.7,
         "combustible": 99.5,
         "km": 50.9,
         "anio": 33.3
@@ -336,43 +336,18 @@
       "source": "mercadolibre",
       "brand": "Mazda",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6666693452-mazda-cx-3-20-i-grand-touring-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=43&type=item&tracking_id=9e045580-adb4-435b-851d-de2b3e98e206&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6666693452-mazda-cx-3-20-i-grand-touring-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=43&type=item&tracking_id=dd348f16-7096-4876-9e42-0093a2630c73&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_990567-MLM122582714767_112026-E-mazda-cx-3-20-i-grand-touring-at.webp",
       "group_id": "g-80e9acfeb7",
-      "_score": 30.1,
+      "_score": 30.3,
       "_components": {
-        "precio": 24.0,
+        "precio": 24.4,
         "combustible": 32.1,
         "km": 54.5,
         "anio": 0.0
       },
       "_trans_status": "AT",
       "_fuel": 17.5,
-      "_fuel_status": "OK"
-    },
-    {
-      "id": "ml-5791521272",
-      "title": "Kia Sorento 2018 2.4 Lx At",
-      "price": "$248,000",
-      "price_int": 248000,
-      "year": "2018",
-      "mileage": "84,000 Km",
-      "location": "Tepatitlán De Morelos - Jalisco",
-      "source": "mercadolibre",
-      "brand": "Kia",
-      "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-5791521272-kia-sorento-24-lx-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=20&type=item&tracking_id=b0efd890-d810-4eea-bfb7-1209c6ad8caa&overlay_label_capability=not_apply&sid=search",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_884692-MLM115019100997_072026-E-kia-sorento-24-lx-at.webp",
-      "group_id": "g-875e13a143",
-      "_score": 23.2,
-      "_components": {
-        "precio": 24.0,
-        "combustible": 8.9,
-        "km": 49.1,
-        "anio": 11.1
-      },
-      "_trans_status": "AT",
-      "_fuel": 14.15,
       "_fuel_status": "OK"
     },
     {
@@ -386,12 +361,12 @@
       "source": "mercadolibre",
       "brand": "Kia",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6665925770-kia-k3-2024-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=item&tracking_id=09f7841f-c1cc-43f9-ab84-682704ea09e0&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6665925770-kia-k3-2024-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=42&type=item&tracking_id=673e5bfc-4a63-4c9f-8903-3e710f3703a9&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_997588-MLM122570955345_112026-E-kia-k3-2024.webp",
       "group_id": "g-2d5d97f806",
-      "_score": 43.9,
+      "_score": 44.1,
       "_components": {
-        "precio": 21.8,
+        "precio": 22.2,
         "combustible": 43.6,
         "km": 71.8,
         "anio": 77.8
@@ -411,12 +386,12 @@
       "source": "mercadolibre",
       "brand": "Kia",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3746752791-kia-soul-16-lx-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=31&type=item&tracking_id=b6e56679-7263-4a1b-9254-0d209ad04310&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3746752791-kia-soul-16-lx-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=23&type=item&tracking_id=6c4d212d-3487-4606-93f2-f81455611c32&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_888788-MLM120426703018_112026-E-kia-soul-16-lx-at.webp",
       "group_id": "g-4746236ab0",
-      "_score": 35.7,
+      "_score": 35.9,
       "_components": {
-        "precio": 19.5,
+        "precio": 20.0,
         "combustible": 22.4,
         "km": 89.1,
         "anio": 33.3
@@ -436,12 +411,12 @@
       "source": "mercadolibre",
       "brand": "Hyundai",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3747245407-hyundai-santa-fe-20-sport-l-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=item&tracking_id=2b4a7b3f-ec6e-4d14-acdd-8f8af2b59372&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3747245407-hyundai-santa-fe-20-sport-l-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=44&type=item&tracking_id=9a3bda00-9392-47e6-a914-165d5aa4c551&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_766259-MLM120427800730_112026-E-hyundai-santa-fe-20-sport-l-at.webp",
       "group_id": "g-eaa534e2c1",
-      "_score": 16.5,
+      "_score": 16.7,
       "_components": {
-        "precio": 14.0,
+        "precio": 14.4,
         "combustible": 0.0,
         "km": 54.5,
         "anio": 0.0
@@ -461,12 +436,12 @@
       "source": "mercadolibre",
       "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3856188867-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=29&type=item&tracking_id=851f57b8-7cef-42ca-9dac-4f1e96928d11&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3856188867-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=29&type=item&tracking_id=91eaa4db-4a84-449e-8a16-f845c20a1d3a&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_849207-MLM122385184285_112026-E-toyota-prius-c-15-hybrid.webp",
       "group_id": "g-ef553c8dcc",
-      "_score": 47.6,
+      "_score": 47.8,
       "_components": {
-        "precio": 11.7,
+        "precio": 12.2,
         "combustible": 100.0,
         "km": 53.6,
         "anio": 22.2
@@ -486,12 +461,12 @@
       "source": "mercadolibre",
       "brand": "Kia",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-5903036670-kia-soul-16-sx-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=37&type=item&tracking_id=056d244f-d1ab-4036-bc82-c7eed7ef6198&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-5903036670-kia-soul-16-sx-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=42&type=item&tracking_id=dbb9cdcc-8124-4ebb-bef7-2f166708e4ac&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_868628-MLM115695955735_082026-E-kia-soul-16-sx-at.webp",
       "group_id": "g-c795e2aadc",
-      "_score": 16.3,
+      "_score": 16.5,
       "_components": {
-        "precio": 11.2,
+        "precio": 11.7,
         "combustible": 24.7,
         "km": 16.4,
         "anio": 11.1
@@ -511,12 +486,12 @@
       "source": "mercadolibre",
       "brand": "Hyundai",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6183557380-hyundai-hb20-hb-16-gl-mid-at-hb-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=39&type=item&tracking_id=ec60dea6-414b-4732-92d2-e926dc8f9ded&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6183557380-hyundai-hb20-hb-16-gl-mid-at-hb-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=23&type=item&tracking_id=9a3bda00-9392-47e6-a914-165d5aa4c551&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_783639-MLM115866297324_092026-E-hyundai-hb20-hb-16-gl-mid-at-hb.webp",
       "group_id": "g-a108de077e",
-      "_score": 37.2,
+      "_score": 37.4,
       "_components": {
-        "precio": 11.2,
+        "precio": 11.7,
         "combustible": 39.1,
         "km": 71.8,
         "anio": 66.7
@@ -536,12 +511,12 @@
       "source": "mercadolibre",
       "brand": "Kia",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6501557728-kia-sorento-24-lx-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=36&type=item&tracking_id=b27167df-aa6f-4901-bae0-24471970502e&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6501557728-kia-sorento-24-lx-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=33&type=item&tracking_id=9158785c-80eb-4bda-98c9-450d6e7953fa&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_861319-MLM118812649968_102026-E-kia-sorento-24-lx-at.webp",
       "group_id": "g-4851879aa0",
-      "_score": 22.2,
+      "_score": 22.4,
       "_components": {
-        "precio": 10.7,
+        "precio": 11.2,
         "combustible": 12.5,
         "km": 59.6,
         "anio": 22.2
@@ -561,12 +536,12 @@
       "source": "mercadolibre",
       "brand": "Mazda",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6630990280-mazda-cx-3-20-i-sport-2wd-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=32&type=item&tracking_id=9e045580-adb4-435b-851d-de2b3e98e206&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6630990280-mazda-cx-3-20-i-sport-2wd-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=31&type=item&tracking_id=dd348f16-7096-4876-9e42-0093a2630c73&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_733873-MLM122094775889_112026-E-mazda-cx-3-20-i-sport-2wd-at.webp",
       "group_id": "g-03ec3dbf26",
-      "_score": 18.2,
+      "_score": 18.5,
       "_components": {
-        "precio": 1.7,
+        "precio": 2.2,
         "combustible": 29.4,
         "km": 32.7,
         "anio": 22.2
@@ -586,12 +561,12 @@
       "source": "mercadolibre",
       "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3836748261-toyota-camry-25-xle-navegacion-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=17&type=item&tracking_id=48b3d2e7-4d07-425e-87e6-2054963603cb&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3836748261-toyota-camry-25-xle-navegacion-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=16&type=item&tracking_id=20d0c7e8-3185-4a46-8fe7-1072c4d7a823&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_908968-MLM119354728313_102026-E-toyota-camry-25-xle-navegacion-at.webp",
       "group_id": "g-b59e724c5a",
-      "_score": 26.0,
+      "_score": 26.3,
       "_components": {
-        "precio": 1.7,
+        "precio": 2.2,
         "combustible": 50.0,
         "km": 51.8,
         "anio": 0.0
@@ -614,9 +589,9 @@
       "link": "https://www.seminuevos.com/vehicle/autos-toyota-camry-guadalajara-2017/4820305",
       "image": "https://images.latamautos.com/thumbs/w/sm/ptx_migration_mexico/182026/4820305/o_o/pt_4820305_1785620855099_404.jpg",
       "group_id": "g-b59e724c5a",
-      "_score": 26.0,
+      "_score": 26.3,
       "_components": {
-        "precio": 1.7,
+        "precio": 2.2,
         "combustible": 50.0,
         "km": 51.8,
         "anio": 0.0
@@ -636,12 +611,12 @@
       "source": "mercadolibre",
       "brand": "Mazda",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6671601682-mazda-cx-3-20-i-sport-2wd-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=33&type=item&tracking_id=9e045580-adb4-435b-851d-de2b3e98e206&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6671601682-mazda-cx-3-20-i-sport-2wd-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=32&type=item&tracking_id=dd348f16-7096-4876-9e42-0093a2630c73&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_941788-MLM120890045804_112026-E-mazda-cx-3-20-i-sport-2wd-at.webp",
       "group_id": "g-334aa5c8e2",
-      "_score": 23.7,
+      "_score": 23.9,
       "_components": {
-        "precio": 1.1,
+        "precio": 1.7,
         "combustible": 29.4,
         "km": 60.9,
         "anio": 22.2
@@ -661,12 +636,12 @@
       "source": "mercadolibre",
       "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6625044530-toyota-prius-2018-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=18&type=item&tracking_id=12ad2953-932f-45b0-be30-fbe911ef138b&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6625044530-toyota-prius-2018-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=15&type=item&tracking_id=67495f6b-5dcb-4542-9da0-ab79599775ba&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_613904-MLM122022510823_112026-E-toyota-prius-2018.webp",
       "group_id": "g-43d2dd58e8",
-      "_score": 40.4,
+      "_score": 40.6,
       "_components": {
-        "precio": 0.6,
+        "precio": 1.1,
         "combustible": 94.5,
         "km": 53.6,
         "anio": 11.1
@@ -686,12 +661,12 @@
       "source": "mercadolibre",
       "brand": "Mazda",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3826604407-mazda-mazda-2-2023-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=28&type=item&tracking_id=235e0e40-5b95-484e-bae8-8cf04eaecbbf&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3826604407-mazda-mazda-2-2023-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=25&type=item&tracking_id=0f32beba-c975-4600-ab88-2fb078aa3d73&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_785006-MLM120199334728_112026-E-mazda-mazda-2-2023.webp",
       "group_id": "g-bf8703621d",
-      "_score": 30.7,
+      "_score": 30.9,
       "_components": {
-        "precio": 0.6,
+        "precio": 1.1,
         "combustible": 50.8,
         "km": 42.8,
         "anio": 66.7
@@ -714,9 +689,9 @@
       "link": "https://auto.mercadolibre.com.mx/MLM-6112502310-kia-k3-16-l-sedan-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=24&type=item&tracking_id=1b7d810c-9fd5-4cac-ab6a-fe81422dfd43&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_972323-MLM116839347909_082026-E.webp",
       "group_id": "g-9e0ac000e3",
-      "_score": 40.9,
+      "_score": 41.1,
       "_components": {
-        "precio": 0.6,
+        "precio": 1.1,
         "combustible": 43.6,
         "km": 99.1,
         "anio": 77.8
@@ -739,9 +714,9 @@
       "link": "https://auto.mercadolibre.com.mx/MLM-3387771987-kia-k3-16-l-sedan-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=19&type=item&tracking_id=1b7d810c-9fd5-4cac-ab6a-fe81422dfd43&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_702333-MLM116674889251_082026-E.webp",
       "group_id": "g-a2da9dd941",
-      "_score": 41.1,
+      "_score": 41.3,
       "_components": {
-        "precio": 0.6,
+        "precio": 1.1,
         "combustible": 43.6,
         "km": 100.0,
         "anio": 77.8
@@ -761,12 +736,12 @@
       "source": "mercadolibre",
       "brand": "Kia",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3721759143-kia-sportage-24-sxl-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=38&type=item&tracking_id=10137972-da07-4cc3-a08e-cf47e44e2231&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3721759143-kia-sportage-24-sxl-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=34&type=item&tracking_id=e7bc1ef4-1cc6-46a8-bab2-eeccd6e0ede6&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_748808-MLM119119267446_112026-E-kia-sportage-24-sxl-at.webp",
       "group_id": "g-38cfcc777d",
-      "_score": 8.5,
+      "_score": 8.7,
       "_components": {
-        "precio": 0.0,
+        "precio": 0.6,
         "combustible": 6.6,
         "km": 32.7,
         "anio": 0.0
@@ -774,32 +749,57 @@
       "_trans_status": "AT",
       "_fuel": 13.81,
       "_fuel_status": "OK"
+    },
+    {
+      "id": "ml-6362917224",
+      "title": "Toyota Prius 2018 Premium L4 16v Hibrido",
+      "price": "$270,000",
+      "price_int": 270000,
+      "year": "2018",
+      "mileage": "119,036 Km",
+      "location": "Zapopan - Jalisco",
+      "source": "mercadolibre",
+      "brand": "Toyota",
+      "transmission": "automatic",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6362917224-toyota-prius-premium-l4-16v-hibrido-2018-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=44&type=item&tracking_id=fe94f5a5-7b64-4875-bc6b-a9b4c8cd9f54&overlay_label_capability=not_apply&sid=search",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_830261-MLM122380408843_112026-E-toyota-prius-premium-l4-16v-hibrido-2018.webp",
+      "group_id": "g-4bab1755bd",
+      "_score": 32.9,
+      "_components": {
+        "precio": 0.0,
+        "combustible": 94.5,
+        "km": 17.2,
+        "anio": 11.1
+      },
+      "_trans_status": "AT",
+      "_fuel": 26.5,
+      "_fuel_status": "OK"
     }
   ],
   "new_cars": [
     {
-      "id": "ml-6556403544",
-      "title": "Mazda Cx-3 2017 2.0 I Grand Touring 2wd At",
-      "price": "$221,999",
-      "price_int": 221999,
-      "year": "2017",
-      "mileage": "96,000 Km",
-      "location": "Guadalajara - Jalisco",
+      "id": "ml-6362917224",
+      "title": "Toyota Prius 2018 Premium L4 16v Hibrido",
+      "price": "$270,000",
+      "price_int": 270000,
+      "year": "2018",
+      "mileage": "119,036 Km",
+      "location": "Zapopan - Jalisco",
       "source": "mercadolibre",
-      "brand": "Mazda",
+      "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6556403544-mazda-cx-3-20-i-grand-touring-2wd-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=48&type=item&tracking_id=9e045580-adb4-435b-851d-de2b3e98e206&overlay_label_capability=not_apply&sid=search",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_706472-MLM121113706688_122026-E-mazda-cx-3-20-i-grand-touring-2wd-at.webp",
-      "group_id": "g-bbd55263bf",
-      "_score": 38.5,
+      "link": "https://auto.mercadolibre.com.mx/MLM-6362917224-toyota-prius-premium-l4-16v-hibrido-2018-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=44&type=item&tracking_id=fe94f5a5-7b64-4875-bc6b-a9b4c8cd9f54&overlay_label_capability=not_apply&sid=search",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_830261-MLM122380408843_112026-E-toyota-prius-premium-l4-16v-hibrido-2018.webp",
+      "group_id": "g-4bab1755bd",
+      "_score": 32.9,
       "_components": {
-        "precio": 53.0,
-        "combustible": 32.1,
-        "km": 38.2,
-        "anio": 0.0
+        "precio": 0.0,
+        "combustible": 94.5,
+        "km": 17.2,
+        "anio": 11.1
       },
       "_trans_status": "AT",
-      "_fuel": 17.5,
+      "_fuel": 26.5,
       "_fuel_status": "OK"
     }
   ]
