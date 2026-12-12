@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T13:07:43.534677Z",
+  "generated_at": "2026-12-12T13:08:00.303150Z",
   "weights": {
     "precio": 0.4,
     "combustible": 0.3,
     "km": 0.2,
     "anio": 0.1
   },
-  "total_count": 29,
+  "total_count": 33,
   "cars": [
     {
       "id": "ml-3496683411",
@@ -19,7 +19,7 @@
       "source": "mercadolibre",
       "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3496683411-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=11&type=item&tracking_id=fe94f5a5-7b64-4875-bc6b-a9b4c8cd9f54&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3496683411-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=item&tracking_id=70df4f3f-eb2a-4c24-aaa7-60fd7fb53f7b&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_866396-MLM117670510003_092026-E-toyota-prius-c-15-hybrid.webp",
       "group_id": "g-6ba9e51102",
       "_score": 54.5,
@@ -43,7 +43,7 @@
           "mileage": "81,983 Km",
           "location": "Atotonilco El Alto - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-3496683411-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=11&type=item&tracking_id=fe94f5a5-7b64-4875-bc6b-a9b4c8cd9f54&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-3496683411-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=3&type=item&tracking_id=70df4f3f-eb2a-4c24-aaa7-60fd7fb53f7b&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_866396-MLM117670510003_092026-E-toyota-prius-c-15-hybrid.webp",
           "transmission": "automatic",
           "brand": "Toyota",
@@ -51,6 +51,46 @@
           "_trans_status": "AT",
           "_fuel": 27.23,
           "_fuel_status": "OK"
+        }
+      ]
+    },
+    {
+      "id": "ml-6751887538",
+      "title": "Toyota Prius 2020 1.5 C Hibrido",
+      "price": "$249,900",
+      "price_int": 249900,
+      "year": "2020",
+      "mileage": "64,000 Km",
+      "location": "Guadalajara - Jalisco",
+      "source": "mercadolibre",
+      "brand": "Toyota",
+      "transmission": "automatic",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6751887538-toyota-prius-c-hibrido-2020-azul-9189-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=34&type=item&tracking_id=45f63d31-ccec-4de4-a518-5ddf56a35b32&overlay_label_capability=not_apply&sid=search",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_737208-MLM123676771727_122026-E-toyota-prius-c-hibrido-2020-azul-9189.webp",
+      "group_id": "g-5f77691ff0",
+      "_score": 54.0,
+      "_components": {
+        "precio": 22.3,
+        "combustible": 94.3,
+        "km": 67.3,
+        "anio": 33.3
+      },
+      "rank": 2,
+      "ads": [
+        {
+          "id": "ml-6751887538",
+          "title": "Toyota Prius 2020 1.5 C Hibrido",
+          "price": "$249,900",
+          "price_int": 249900,
+          "year": "2020",
+          "mileage": "64,000 Km",
+          "location": "Guadalajara - Jalisco",
+          "source": "mercadolibre",
+          "link": "https://auto.mercadolibre.com.mx/MLM-6751887538-toyota-prius-c-hibrido-2020-azul-9189-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=34&type=item&tracking_id=45f63d31-ccec-4de4-a518-5ddf56a35b32&overlay_label_capability=not_apply&sid=search",
+          "image": "https://http2.mlstatic.com/D_Q_NP_2X_737208-MLM123676771727_122026-E-toyota-prius-c-hibrido-2020-azul-9189.webp",
+          "transmission": "automatic",
+          "brand": "Toyota",
+          "group_id": "g-5f77691ff0"
         }
       ]
     },
@@ -65,7 +105,7 @@
       "source": "mercadolibre",
       "brand": "Hyundai",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3790793779-hyundai-elantra-2017-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=33&type=item&tracking_id=641be49e-d84c-4fc5-95df-897a081f6ef0&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3790793779-hyundai-elantra-2017-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=32&type=item&tracking_id=e8a3052b-ada4-4f11-82ad-5e3d4346044d&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_856334-MLM121993246073_112026-E-hyundai-elantra-2017.webp",
       "group_id": "g-247461e9a7",
       "_score": 51.5,
@@ -78,7 +118,7 @@
       "_trans_status": "AT",
       "_fuel": 18.41,
       "_fuel_status": "OK",
-      "rank": 2,
+      "rank": 3,
       "ads": [
         {
           "id": "ml-3790793779",
@@ -89,7 +129,7 @@
           "mileage": "138,000 Km",
           "location": "Tlajomulco De Zúñiga - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-3790793779-hyundai-elantra-2017-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=33&type=item&tracking_id=641be49e-d84c-4fc5-95df-897a081f6ef0&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-3790793779-hyundai-elantra-2017-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=32&type=item&tracking_id=e8a3052b-ada4-4f11-82ad-5e3d4346044d&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_856334-MLM121993246073_112026-E-hyundai-elantra-2017.webp",
           "transmission": "automatic",
           "brand": "Hyundai",
@@ -124,7 +164,7 @@
       "_trans_status": "AT",
       "_fuel": 19.0,
       "_fuel_status": "OK",
-      "rank": 3,
+      "rank": 4,
       "ads": [
         {
           "id": "ml-6490627530",
@@ -157,7 +197,7 @@
       "source": "mercadolibre",
       "brand": "Mazda",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6501760126-mazda-mazda-2-15-i-touring-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=item&tracking_id=b2a1d7bd-603c-4ea7-843a-0cf55da2a1d8&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6501760126-mazda-mazda-2-15-i-touring-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=40&type=item&tracking_id=100e77e1-ede9-4e73-b5b3-171730a80c51&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_608985-MLM122316292785_112026-E-mazda-mazda-2-15-i-touring-at.webp",
       "group_id": "g-2effa09b3a",
       "_score": 47.9,
@@ -170,7 +210,7 @@
       "_trans_status": "AT",
       "_fuel": 20.2,
       "_fuel_status": "OK",
-      "rank": 4,
+      "rank": 5,
       "ads": [
         {
           "id": "ml-6501760126",
@@ -181,7 +221,7 @@
           "mileage": "71,000 Km",
           "location": "Guadalajara - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-6501760126-mazda-mazda-2-15-i-touring-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=1&type=item&tracking_id=b2a1d7bd-603c-4ea7-843a-0cf55da2a1d8&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-6501760126-mazda-mazda-2-15-i-touring-at-_JM#polycard_client=search-desktop&price_drop=false&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=40&type=item&tracking_id=100e77e1-ede9-4e73-b5b3-171730a80c51&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_608985-MLM122316292785_112026-E-mazda-mazda-2-15-i-touring-at.webp",
           "transmission": "automatic",
           "brand": "Mazda",
@@ -203,7 +243,7 @@
       "source": "mercadolibre",
       "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3856188867-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=29&type=item&tracking_id=91eaa4db-4a84-449e-8a16-f845c20a1d3a&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3856188867-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=28&type=item&tracking_id=45f63d31-ccec-4de4-a518-5ddf56a35b32&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_849207-MLM122385184285_112026-E-toyota-prius-c-15-hybrid.webp",
       "group_id": "g-ef553c8dcc",
       "_score": 47.8,
@@ -216,7 +256,7 @@
       "_trans_status": "AT",
       "_fuel": 27.3,
       "_fuel_status": "OK",
-      "rank": 5,
+      "rank": 6,
       "ads": [
         {
           "id": "ml-3856188867",
@@ -227,7 +267,7 @@
           "mileage": "79,000 Km",
           "location": "Zapopan - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-3856188867-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=29&type=item&tracking_id=91eaa4db-4a84-449e-8a16-f845c20a1d3a&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-3856188867-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=28&type=item&tracking_id=45f63d31-ccec-4de4-a518-5ddf56a35b32&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_849207-MLM122385184285_112026-E-toyota-prius-c-15-hybrid.webp",
           "transmission": "automatic",
           "brand": "Toyota",
@@ -235,6 +275,86 @@
           "_trans_status": "AT",
           "_fuel": 27.3,
           "_fuel_status": "OK"
+        }
+      ]
+    },
+    {
+      "id": "ml-3550315563",
+      "title": "Kia K3 2026 1.6 L Sedan At",
+      "price": "$262,416",
+      "price_int": 262416,
+      "year": "2026",
+      "mileage": "32,937 Km",
+      "location": "Zapopan - Jalisco",
+      "source": "mercadolibre",
+      "brand": "Kia",
+      "transmission": "automatic",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3550315563-kia-k3-2026-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=47&type=item&tracking_id=869bde16-6ff9-446c-b12b-ecfd2d7f0a87&overlay_label_capability=not_apply&sid=search",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_939663-MLM118314804850_102026-E-kia-k3-2026.webp",
+      "group_id": "g-104e0b131c",
+      "_score": 45.6,
+      "_components": {
+        "precio": 8.4,
+        "combustible": 43.6,
+        "km": 95.5,
+        "anio": 100.0
+      },
+      "rank": 7,
+      "ads": [
+        {
+          "id": "ml-3550315563",
+          "title": "Kia K3 2026 1.6 L Sedan At",
+          "price": "$262,416",
+          "price_int": 262416,
+          "year": "2026",
+          "mileage": "32,937 Km",
+          "location": "Zapopan - Jalisco",
+          "source": "mercadolibre",
+          "link": "https://auto.mercadolibre.com.mx/MLM-3550315563-kia-k3-2026-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=47&type=item&tracking_id=869bde16-6ff9-446c-b12b-ecfd2d7f0a87&overlay_label_capability=not_apply&sid=search",
+          "image": "https://http2.mlstatic.com/D_Q_NP_2X_939663-MLM118314804850_102026-E-kia-k3-2026.webp",
+          "transmission": "automatic",
+          "brand": "Kia",
+          "group_id": "g-104e0b131c"
+        }
+      ]
+    },
+    {
+      "id": "ml-6289944008",
+      "title": "Kia K3 2026 1.6 L Sedan At",
+      "price": "$262,416",
+      "price_int": 262416,
+      "year": "2026",
+      "mileage": "34,330 Km",
+      "location": "Zapopan - Jalisco",
+      "source": "mercadolibre",
+      "brand": "Kia",
+      "transmission": "automatic",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6289944008-kia-k3-2026-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=48&type=item&tracking_id=869bde16-6ff9-446c-b12b-ecfd2d7f0a87&overlay_label_capability=not_apply&sid=search",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_687897-MLM119688410607_102026-E-kia-k3-2026.webp",
+      "group_id": "g-a2d186c2cd",
+      "_score": 45.3,
+      "_components": {
+        "precio": 8.4,
+        "combustible": 43.6,
+        "km": 94.2,
+        "anio": 100.0
+      },
+      "rank": 8,
+      "ads": [
+        {
+          "id": "ml-6289944008",
+          "title": "Kia K3 2026 1.6 L Sedan At",
+          "price": "$262,416",
+          "price_int": 262416,
+          "year": "2026",
+          "mileage": "34,330 Km",
+          "location": "Zapopan - Jalisco",
+          "source": "mercadolibre",
+          "link": "https://auto.mercadolibre.com.mx/MLM-6289944008-kia-k3-2026-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=48&type=item&tracking_id=869bde16-6ff9-446c-b12b-ecfd2d7f0a87&overlay_label_capability=not_apply&sid=search",
+          "image": "https://http2.mlstatic.com/D_Q_NP_2X_687897-MLM119688410607_102026-E-kia-k3-2026.webp",
+          "transmission": "automatic",
+          "brand": "Kia",
+          "group_id": "g-a2d186c2cd"
         }
       ]
     },
@@ -249,7 +369,7 @@
       "source": "mercadolibre",
       "brand": "Kia",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6665925770-kia-k3-2024-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=42&type=item&tracking_id=673e5bfc-4a63-4c9f-8903-3e710f3703a9&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6665925770-kia-k3-2024-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=30&type=item&tracking_id=33d4ccd9-53d7-46ad-89d9-287f0b9967ec&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_997588-MLM122570955345_112026-E-kia-k3-2024.webp",
       "group_id": "g-2d5d97f806",
       "_score": 44.1,
@@ -262,7 +382,7 @@
       "_trans_status": "AT",
       "_fuel": 19.16,
       "_fuel_status": "OK",
-      "rank": 6,
+      "rank": 9,
       "ads": [
         {
           "id": "ml-6665925770",
@@ -273,7 +393,7 @@
           "mileage": "59,067 Km",
           "location": "Zapopan - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-6665925770-kia-k3-2024-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=42&type=item&tracking_id=673e5bfc-4a63-4c9f-8903-3e710f3703a9&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-6665925770-kia-k3-2024-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=30&type=item&tracking_id=33d4ccd9-53d7-46ad-89d9-287f0b9967ec&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_997588-MLM122570955345_112026-E-kia-k3-2024.webp",
           "transmission": "automatic",
           "brand": "Kia",
@@ -295,7 +415,7 @@
       "source": "mercadolibre",
       "brand": "Mazda",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6674956020-mazda-mazda-6-25-i-grand-touring-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=29&type=item&tracking_id=03e72c2a-713e-4e27-9090-223d751a7b62&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6674956020-mazda-mazda-6-25-i-grand-touring-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=27&type=item&tracking_id=f27a37d6-810e-4d3c-9490-3914e40232fc&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_776191-MLM120948614786_112026-E-mazda-mazda-6-25-i-grand-touring-at.webp",
       "group_id": "g-f20e7f608c",
       "_score": 43.6,
@@ -308,7 +428,7 @@
       "_trans_status": "AT",
       "_fuel": 16.3,
       "_fuel_status": "OK",
-      "rank": 7,
+      "rank": 10,
       "ads": [
         {
           "id": "ml-6674956020",
@@ -319,151 +439,13 @@
           "mileage": "41,200 Km",
           "location": "Guadalajara - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-6674956020-mazda-mazda-6-25-i-grand-touring-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=29&type=item&tracking_id=03e72c2a-713e-4e27-9090-223d751a7b62&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-6674956020-mazda-mazda-6-25-i-grand-touring-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=27&type=item&tracking_id=f27a37d6-810e-4d3c-9490-3914e40232fc&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_776191-MLM120948614786_112026-E-mazda-mazda-6-25-i-grand-touring-at.webp",
           "transmission": "automatic",
           "brand": "Mazda",
           "group_id": "g-f20e7f608c",
           "_trans_status": "AT",
           "_fuel": 16.3,
-          "_fuel_status": "OK"
-        }
-      ]
-    },
-    {
-      "id": "ml-3387771987",
-      "title": "Kia K3 2024 1.6 L Sedan At",
-      "price": "$269,000",
-      "price_int": 269000,
-      "year": "2024",
-      "mileage": "28,000 Km",
-      "location": "Zapopan - Jalisco",
-      "source": "mercadolibre",
-      "brand": "Kia",
-      "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3387771987-kia-k3-16-l-sedan-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=19&type=item&tracking_id=1b7d810c-9fd5-4cac-ab6a-fe81422dfd43&sid=search",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_702333-MLM116674889251_082026-E.webp",
-      "group_id": "g-a2da9dd941",
-      "_score": 41.3,
-      "_components": {
-        "precio": 1.1,
-        "combustible": 43.6,
-        "km": 100.0,
-        "anio": 77.8
-      },
-      "_trans_status": "AT",
-      "_fuel": 19.16,
-      "_fuel_status": "OK",
-      "rank": 8,
-      "ads": [
-        {
-          "id": "ml-3387771987",
-          "title": "Kia K3 2024 1.6 L Sedan At",
-          "price": "$269,000",
-          "price_int": 269000,
-          "year": "2024",
-          "mileage": "28,000 Km",
-          "location": "Zapopan - Jalisco",
-          "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-3387771987-kia-k3-16-l-sedan-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=19&type=item&tracking_id=1b7d810c-9fd5-4cac-ab6a-fe81422dfd43&sid=search",
-          "image": "https://http2.mlstatic.com/D_Q_NP_2X_702333-MLM116674889251_082026-E.webp",
-          "transmission": "automatic",
-          "brand": "Kia",
-          "group_id": "g-a2da9dd941",
-          "_trans_status": "AT",
-          "_fuel": 19.16,
-          "_fuel_status": "OK"
-        }
-      ]
-    },
-    {
-      "id": "ml-6112502310",
-      "title": "Kia K3 2024 1.6 L Sedan At",
-      "price": "$269,000",
-      "price_int": 269000,
-      "year": "2024",
-      "mileage": "29,000 Km",
-      "location": "Zapopan - Jalisco",
-      "source": "mercadolibre",
-      "brand": "Kia",
-      "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6112502310-kia-k3-16-l-sedan-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=24&type=item&tracking_id=1b7d810c-9fd5-4cac-ab6a-fe81422dfd43&sid=search",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_972323-MLM116839347909_082026-E.webp",
-      "group_id": "g-9e0ac000e3",
-      "_score": 41.1,
-      "_components": {
-        "precio": 1.1,
-        "combustible": 43.6,
-        "km": 99.1,
-        "anio": 77.8
-      },
-      "_trans_status": "AT",
-      "_fuel": 19.16,
-      "_fuel_status": "OK",
-      "rank": 9,
-      "ads": [
-        {
-          "id": "ml-6112502310",
-          "title": "Kia K3 2024 1.6 L Sedan At",
-          "price": "$269,000",
-          "price_int": 269000,
-          "year": "2024",
-          "mileage": "29,000 Km",
-          "location": "Zapopan - Jalisco",
-          "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-6112502310-kia-k3-16-l-sedan-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=24&type=item&tracking_id=1b7d810c-9fd5-4cac-ab6a-fe81422dfd43&sid=search",
-          "image": "https://http2.mlstatic.com/D_Q_NP_2X_972323-MLM116839347909_082026-E.webp",
-          "transmission": "automatic",
-          "brand": "Kia",
-          "group_id": "g-9e0ac000e3",
-          "_trans_status": "AT",
-          "_fuel": 19.16,
-          "_fuel_status": "OK"
-        }
-      ]
-    },
-    {
-      "id": "ml-3826854033",
-      "title": "Kia Sorento 2017 2.4 Lx At",
-      "price": "$209,000",
-      "price_int": 209000,
-      "year": "2017",
-      "mileage": "77,000 Km",
-      "location": "Zapopan - Jalisco",
-      "source": "mercadolibre",
-      "brand": "Kia",
-      "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3826854033-kia-sorento-24-lx-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=27&type=item&tracking_id=9158785c-80eb-4bda-98c9-450d6e7953fa&overlay_label_capability=not_apply&sid=search",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_682963-MLM121959398371_112026-E-kia-sorento-24-lx-at.webp",
-      "group_id": "g-b8fb197270",
-      "_score": 40.9,
-      "_components": {
-        "precio": 67.7,
-        "combustible": 8.9,
-        "km": 55.5,
-        "anio": 0.0
-      },
-      "_trans_status": "AT",
-      "_fuel": 14.15,
-      "_fuel_status": "OK",
-      "rank": 10,
-      "ads": [
-        {
-          "id": "ml-3826854033",
-          "title": "Kia Sorento 2017 2.4 Lx At",
-          "price": "$209,000",
-          "price_int": 209000,
-          "year": "2017",
-          "mileage": "77,000 Km",
-          "location": "Zapopan - Jalisco",
-          "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-3826854033-kia-sorento-24-lx-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=27&type=item&tracking_id=9158785c-80eb-4bda-98c9-450d6e7953fa&overlay_label_capability=not_apply&sid=search",
-          "image": "https://http2.mlstatic.com/D_Q_NP_2X_682963-MLM121959398371_112026-E-kia-sorento-24-lx-at.webp",
-          "transmission": "automatic",
-          "brand": "Kia",
-          "group_id": "g-b8fb197270",
-          "_trans_status": "AT",
-          "_fuel": 14.15,
           "_fuel_status": "OK"
         }
       ]
