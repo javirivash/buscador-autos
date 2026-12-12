@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T13:08:00.303150Z",
+  "generated_at": "2026-12-12T13:08:06.781756Z",
   "weights": {
     "precio": 0.4,
     "combustible": 0.3,
@@ -75,6 +75,9 @@
         "km": 67.3,
         "anio": 33.3
       },
+      "_trans_status": "AT",
+      "_fuel": 26.48,
+      "_fuel_status": "OK",
       "rank": 2,
       "ads": [
         {
@@ -90,7 +93,10 @@
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_737208-MLM123676771727_122026-E-toyota-prius-c-hibrido-2020-azul-9189.webp",
           "transmission": "automatic",
           "brand": "Toyota",
-          "group_id": "g-5f77691ff0"
+          "group_id": "g-5f77691ff0",
+          "_trans_status": "AT",
+          "_fuel": 26.48,
+          "_fuel_status": "OK"
         }
       ]
     },
@@ -299,6 +305,9 @@
         "km": 95.5,
         "anio": 100.0
       },
+      "_trans_status": "AT",
+      "_fuel": 19.16,
+      "_fuel_status": "OK",
       "rank": 7,
       "ads": [
         {
@@ -314,7 +323,10 @@
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_939663-MLM118314804850_102026-E-kia-k3-2026.webp",
           "transmission": "automatic",
           "brand": "Kia",
-          "group_id": "g-104e0b131c"
+          "group_id": "g-104e0b131c",
+          "_trans_status": "AT",
+          "_fuel": 19.16,
+          "_fuel_status": "OK"
         }
       ]
     },
@@ -339,6 +351,9 @@
         "km": 94.2,
         "anio": 100.0
       },
+      "_trans_status": "AT",
+      "_fuel": 19.16,
+      "_fuel_status": "OK",
       "rank": 8,
       "ads": [
         {
@@ -354,7 +369,10 @@
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_687897-MLM119688410607_102026-E-kia-k3-2026.webp",
           "transmission": "automatic",
           "brand": "Kia",
-          "group_id": "g-a2d186c2cd"
+          "group_id": "g-a2d186c2cd",
+          "_trans_status": "AT",
+          "_fuel": 19.16,
+          "_fuel_status": "OK"
         }
       ]
     },
