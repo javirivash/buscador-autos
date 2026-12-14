@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T13:07:39.021634Z",
+  "generated_at": "2026-12-14T13:07:45.507527Z",
   "weights": {
     "precio": 0.4,
     "combustible": 0.3,
@@ -259,6 +259,9 @@
         "km": 100.0,
         "anio": 77.8
       },
+      "_trans_status": "AT",
+      "_fuel": 19.16,
+      "_fuel_status": "OK",
       "rank": 6,
       "ads": [
         {
@@ -274,7 +277,10 @@
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_952686-MLM121107569678_122026-E-kia-k3-16-l-sedan-at.webp",
           "transmission": "automatic",
           "brand": "Kia",
-          "group_id": "g-b4d2319658"
+          "group_id": "g-b4d2319658",
+          "_trans_status": "AT",
+          "_fuel": 19.16,
+          "_fuel_status": "OK"
         }
       ]
     },
