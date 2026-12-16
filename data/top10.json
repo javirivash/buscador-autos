@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:07:36.367009Z",
+  "generated_at": "2026-12-16T13:07:42.710751Z",
   "weights": {
     "precio": 0.4,
     "combustible": 0.3,
@@ -75,6 +75,9 @@
         "km": 29.4,
         "anio": 11.1
       },
+      "_trans_status": "AT",
+      "_fuel": 18.42,
+      "_fuel_status": "OK",
       "rank": 2,
       "ads": [
         {
@@ -90,7 +93,10 @@
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_712246-MLM123635210659_122026-E-hyundai-elantra-limited-tech-navi-20-lt-tratocar-13578-1112.webp",
           "transmission": "automatic",
           "brand": "Hyundai",
-          "group_id": "g-ba924edf3f"
+          "group_id": "g-ba924edf3f",
+          "_trans_status": "AT",
+          "_fuel": 18.42,
+          "_fuel_status": "OK"
         }
       ]
     },
