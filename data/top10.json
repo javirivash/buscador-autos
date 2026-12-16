@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:08:15.726720Z",
+  "generated_at": "2026-12-16T13:07:36.367009Z",
   "weights": {
     "precio": 0.4,
     "combustible": 0.3,
@@ -19,8 +19,8 @@
       "source": "mercadolibre",
       "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3953741073-toyota-prius-2021-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=24&type=item&tracking_id=efdd8d8d-3e1d-4d5b-a850-39d222cd699f&overlay_label_capability=not_apply&sid=search",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_838877-MLM123848934581_122026-E-toyota-prius-2021.webp",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3953741073-toyota-prius-2021-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=17&type=item&tracking_id=e0e987bd-0815-445a-9936-d7dcf6dcb1f8&overlay_label_capability=not_apply&sid=search",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_635661-MLM122113009330_122026-E-toyota-prius-2021.webp",
       "group_id": "g-a528a12508",
       "_score": 59.3,
       "_components": {
@@ -43,14 +43,54 @@
           "mileage": "67,600 Km",
           "location": "Guadalajara - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-3953741073-toyota-prius-2021-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=24&type=item&tracking_id=efdd8d8d-3e1d-4d5b-a850-39d222cd699f&overlay_label_capability=not_apply&sid=search",
-          "image": "https://http2.mlstatic.com/D_Q_NP_2X_838877-MLM123848934581_122026-E-toyota-prius-2021.webp",
+          "link": "https://auto.mercadolibre.com.mx/MLM-3953741073-toyota-prius-2021-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=17&type=item&tracking_id=e0e987bd-0815-445a-9936-d7dcf6dcb1f8&overlay_label_capability=not_apply&sid=search",
+          "image": "https://http2.mlstatic.com/D_Q_NP_2X_635661-MLM122113009330_122026-E-toyota-prius-2021.webp",
           "transmission": "automatic",
           "brand": "Toyota",
           "group_id": "g-a528a12508",
           "_trans_status": "AT",
           "_fuel": 26.47,
           "_fuel_status": "OK"
+        }
+      ]
+    },
+    {
+      "id": "ml-6748053872",
+      "title": "Hyundai Elantra 2018 Limited Tech Navi 2.0 Lt",
+      "price": "$184,000",
+      "price_int": 184000,
+      "year": "2018",
+      "mileage": "108,276 Km",
+      "location": "Guadalajara - Jalisco",
+      "source": "mercadolibre",
+      "brand": "Hyundai",
+      "transmission": "automatic",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6748053872-hyundai-elantra-limited-tech-navi-20-lt-tratocar-13578-1112-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=47&type=item&tracking_id=c46b6697-92da-4d9a-9778-30c6fbdafc43&overlay_label_capability=not_apply&sid=search",
+      "image": "https://http2.mlstatic.com/D_Q_NP_2X_712246-MLM123635210659_122026-E-hyundai-elantra-limited-tech-navi-20-lt-tratocar-13578-1112.webp",
+      "group_id": "g-ba924edf3f",
+      "_score": 56.7,
+      "_components": {
+        "precio": 95.4,
+        "combustible": 38.5,
+        "km": 29.4,
+        "anio": 11.1
+      },
+      "rank": 2,
+      "ads": [
+        {
+          "id": "ml-6748053872",
+          "title": "Hyundai Elantra 2018 Limited Tech Navi 2.0 Lt",
+          "price": "$184,000",
+          "price_int": 184000,
+          "year": "2018",
+          "mileage": "108,276 Km",
+          "location": "Guadalajara - Jalisco",
+          "source": "mercadolibre",
+          "link": "https://auto.mercadolibre.com.mx/MLM-6748053872-hyundai-elantra-limited-tech-navi-20-lt-tratocar-13578-1112-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=47&type=item&tracking_id=c46b6697-92da-4d9a-9778-30c6fbdafc43&overlay_label_capability=not_apply&sid=search",
+          "image": "https://http2.mlstatic.com/D_Q_NP_2X_712246-MLM123635210659_122026-E-hyundai-elantra-limited-tech-navi-20-lt-tratocar-13578-1112.webp",
+          "transmission": "automatic",
+          "brand": "Hyundai",
+          "group_id": "g-ba924edf3f"
         }
       ]
     },
@@ -65,7 +105,7 @@
       "source": "mercadolibre",
       "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6750754642-toyota-prius-c-hibrido-2020-blanco-6794-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=36&type=item&tracking_id=c2dc6959-c444-4ebc-9898-a2319b5b6f94&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6750754642-toyota-prius-c-hibrido-2020-blanco-6794-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=34&type=item&tracking_id=a59e44b2-8ef9-41eb-b502-88fe6ee0ff79&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_688762-MLM123663727591_122026-E-toyota-prius-c-hibrido-2020-blanco-6794.webp",
       "group_id": "g-cb62b1d648",
       "_score": 55.1,
@@ -78,7 +118,7 @@
       "_trans_status": "AT",
       "_fuel": 26.48,
       "_fuel_status": "OK",
-      "rank": 2,
+      "rank": 3,
       "ads": [
         {
           "id": "ml-6750754642",
@@ -89,7 +129,7 @@
           "mileage": "57,000 Km",
           "location": "Guadalajara - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-6750754642-toyota-prius-c-hibrido-2020-blanco-6794-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=36&type=item&tracking_id=c2dc6959-c444-4ebc-9898-a2319b5b6f94&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-6750754642-toyota-prius-c-hibrido-2020-blanco-6794-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=34&type=item&tracking_id=a59e44b2-8ef9-41eb-b502-88fe6ee0ff79&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_688762-MLM123663727591_122026-E-toyota-prius-c-hibrido-2020-blanco-6794.webp",
           "transmission": "automatic",
           "brand": "Toyota",
@@ -111,7 +151,7 @@
       "source": "mercadolibre",
       "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3496683411-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=28&type=item&tracking_id=c2dc6959-c444-4ebc-9898-a2319b5b6f94&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3496683411-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=27&type=item&tracking_id=a59e44b2-8ef9-41eb-b502-88fe6ee0ff79&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_866396-MLM117670510003_092026-E-toyota-prius-c-15-hybrid.webp",
       "group_id": "g-6ba9e51102",
       "_score": 54.6,
@@ -124,7 +164,7 @@
       "_trans_status": "AT",
       "_fuel": 27.23,
       "_fuel_status": "OK",
-      "rank": 3,
+      "rank": 4,
       "ads": [
         {
           "id": "ml-3496683411",
@@ -135,7 +175,7 @@
           "mileage": "81,983 Km",
           "location": "Atotonilco El Alto - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-3496683411-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=28&type=item&tracking_id=c2dc6959-c444-4ebc-9898-a2319b5b6f94&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-3496683411-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=27&type=item&tracking_id=a59e44b2-8ef9-41eb-b502-88fe6ee0ff79&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_866396-MLM117670510003_092026-E-toyota-prius-c-15-hybrid.webp",
           "transmission": "automatic",
           "brand": "Toyota",
@@ -157,7 +197,7 @@
       "source": "mercadolibre",
       "brand": "Hyundai",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3942978387-hyundai-elantra-20-gls-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=47&type=item&tracking_id=8b2255a1-5d75-4251-8157-19f0daf34e57&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3942978387-hyundai-elantra-20-gls-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=8&type=item&tracking_id=2d6941ff-b6dd-4994-9586-0ecdb28de4f5&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_994731-MLM121884369880_122026-E-hyundai-elantra-20-gls-at.webp",
       "group_id": "g-5cdb145860",
       "_score": 54.0,
@@ -170,7 +210,7 @@
       "_trans_status": "AT",
       "_fuel": 18.42,
       "_fuel_status": "OK",
-      "rank": 4,
+      "rank": 5,
       "ads": [
         {
           "id": "ml-3942978387",
@@ -181,7 +221,7 @@
           "mileage": "133,666 Km",
           "location": "Zapopan - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-3942978387-hyundai-elantra-20-gls-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=47&type=item&tracking_id=8b2255a1-5d75-4251-8157-19f0daf34e57&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-3942978387-hyundai-elantra-20-gls-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=8&type=item&tracking_id=2d6941ff-b6dd-4994-9586-0ecdb28de4f5&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_994731-MLM121884369880_122026-E-hyundai-elantra-20-gls-at.webp",
           "transmission": "automatic",
           "brand": "Hyundai",
@@ -203,7 +243,7 @@
       "source": "mercadolibre",
       "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6751887538-toyota-prius-c-hibrido-2020-azul-9189-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=39&type=item&tracking_id=c2dc6959-c444-4ebc-9898-a2319b5b6f94&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6751887538-toyota-prius-c-hibrido-2020-azul-9189-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=38&type=item&tracking_id=a59e44b2-8ef9-41eb-b502-88fe6ee0ff79&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_737208-MLM123676771727_122026-E-toyota-prius-c-hibrido-2020-azul-9189.webp",
       "group_id": "g-5f77691ff0",
       "_score": 53.9,
@@ -216,7 +256,7 @@
       "_trans_status": "AT",
       "_fuel": 26.48,
       "_fuel_status": "OK",
-      "rank": 5,
+      "rank": 6,
       "ads": [
         {
           "id": "ml-6751887538",
@@ -227,7 +267,7 @@
           "mileage": "64,000 Km",
           "location": "Guadalajara - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-6751887538-toyota-prius-c-hibrido-2020-azul-9189-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=39&type=item&tracking_id=c2dc6959-c444-4ebc-9898-a2319b5b6f94&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-6751887538-toyota-prius-c-hibrido-2020-azul-9189-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=38&type=item&tracking_id=a59e44b2-8ef9-41eb-b502-88fe6ee0ff79&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_737208-MLM123676771727_122026-E-toyota-prius-c-hibrido-2020-azul-9189.webp",
           "transmission": "automatic",
           "brand": "Toyota",
@@ -249,7 +289,7 @@
       "source": "mercadolibre",
       "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3942768307-toyota-yaris-2020-economico-confiable-y-con-excelente-rend-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=8&type=item&tracking_id=0881a778-0b73-44cb-bd9a-e55f6285cc59&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3942768307-toyota-yaris-2020-economico-confiable-y-con-excelente-rend-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=7&type=item&tracking_id=d3aad3ce-deab-4bd1-9fe8-cedc0e6a14ab&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_862548-MLM121883265774_122026-E-toyota-yaris-2020-economico-confiable-y-con-excelente-rend.webp",
       "group_id": "g-b1d8c67468",
       "_score": 52.6,
@@ -262,7 +302,7 @@
       "_trans_status": "AT",
       "_fuel": 20.1,
       "_fuel_status": "OK",
-      "rank": 6,
+      "rank": 7,
       "ads": [
         {
           "id": "ml-3942768307",
@@ -273,7 +313,7 @@
           "mileage": "143,000 Km",
           "location": "Guadalajara - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-3942768307-toyota-yaris-2020-economico-confiable-y-con-excelente-rend-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=8&type=item&tracking_id=0881a778-0b73-44cb-bd9a-e55f6285cc59&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-3942768307-toyota-yaris-2020-economico-confiable-y-con-excelente-rend-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=7&type=item&tracking_id=d3aad3ce-deab-4bd1-9fe8-cedc0e6a14ab&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_862548-MLM121883265774_122026-E-toyota-yaris-2020-economico-confiable-y-con-excelente-rend.webp",
           "transmission": "automatic",
           "brand": "Toyota",
@@ -308,7 +348,7 @@
       "_trans_status": "AT",
       "_fuel": 18.41,
       "_fuel_status": "OK",
-      "rank": 7,
+      "rank": 8,
       "ads": [
         {
           "id": "ml-3790793779",
@@ -341,7 +381,7 @@
       "source": "mercadolibre",
       "brand": "Toyota",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-6754563422-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=34&type=item&tracking_id=c2dc6959-c444-4ebc-9898-a2319b5b6f94&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-6754563422-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=32&type=item&tracking_id=a59e44b2-8ef9-41eb-b502-88fe6ee0ff79&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_666606-MLM121871664982_122026-E-toyota-prius-c-15-hybrid.webp",
       "group_id": "g-593cf18620",
       "_score": 51.9,
@@ -354,7 +394,7 @@
       "_trans_status": "AT",
       "_fuel": 27.23,
       "_fuel_status": "OK",
-      "rank": 8,
+      "rank": 9,
       "ads": [
         {
           "id": "ml-6754563422",
@@ -365,7 +405,7 @@
           "mileage": "68,000 Km",
           "location": "Zapopan - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-6754563422-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=34&type=item&tracking_id=c2dc6959-c444-4ebc-9898-a2319b5b6f94&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-6754563422-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=32&type=item&tracking_id=a59e44b2-8ef9-41eb-b502-88fe6ee0ff79&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_666606-MLM121871664982_122026-E-toyota-prius-c-15-hybrid.webp",
           "transmission": "automatic",
           "brand": "Toyota",
@@ -387,7 +427,7 @@
       "source": "mercadolibre",
       "brand": "Kia",
       "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3941956601-kia-forte-20-ex-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=30&type=item&tracking_id=808f3879-986b-499b-b020-495cae8d1aaa&overlay_label_capability=not_apply&sid=search",
+      "link": "https://auto.mercadolibre.com.mx/MLM-3941956601-kia-forte-20-ex-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=27&type=item&tracking_id=96cb04ff-d095-48c5-b9a5-05f473e2ba34&overlay_label_capability=not_apply&sid=search",
       "image": "https://http2.mlstatic.com/D_Q_NP_2X_733007-MLM121872839742_122026-E-kia-forte-20-ex-at.webp",
       "group_id": "g-5f8e6ce639",
       "_score": 51.6,
@@ -400,7 +440,7 @@
       "_trans_status": "AT",
       "_fuel": 15.72,
       "_fuel_status": "OK",
-      "rank": 9,
+      "rank": 10,
       "ads": [
         {
           "id": "ml-3941956601",
@@ -411,59 +451,13 @@
           "mileage": "96,000 Km",
           "location": "Tlajomulco De Zúñiga - Jalisco",
           "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-3941956601-kia-forte-20-ex-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=30&type=item&tracking_id=808f3879-986b-499b-b020-495cae8d1aaa&overlay_label_capability=not_apply&sid=search",
+          "link": "https://auto.mercadolibre.com.mx/MLM-3941956601-kia-forte-20-ex-at-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=27&type=item&tracking_id=96cb04ff-d095-48c5-b9a5-05f473e2ba34&overlay_label_capability=not_apply&sid=search",
           "image": "https://http2.mlstatic.com/D_Q_NP_2X_733007-MLM121872839742_122026-E-kia-forte-20-ex-at.webp",
           "transmission": "automatic",
           "brand": "Kia",
           "group_id": "g-5f8e6ce639",
           "_trans_status": "AT",
           "_fuel": 15.72,
-          "_fuel_status": "OK"
-        }
-      ]
-    },
-    {
-      "id": "ml-3901869871",
-      "title": "Toyota Prius C 2021 1.5 Hybrid",
-      "price": "$259,000",
-      "price_int": 259000,
-      "year": "2021",
-      "mileage": "75,000 Km",
-      "location": "Zapopan - Jalisco",
-      "source": "mercadolibre",
-      "brand": "Toyota",
-      "transmission": "automatic",
-      "link": "https://auto.mercadolibre.com.mx/MLM-3901869871-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=24&type=item&tracking_id=58615b9f-65d6-43d3-a5fe-3dc7fffb3d7c&overlay_label_capability=not_apply&sid=search",
-      "image": "https://http2.mlstatic.com/D_Q_NP_2X_799434-MLM121364835174_122026-E-toyota-prius-c-15-hybrid.webp",
-      "group_id": "g-b7c6c46552",
-      "_score": 50.7,
-      "_components": {
-        "precio": 12.2,
-        "combustible": 99.5,
-        "km": 57.6,
-        "anio": 44.4
-      },
-      "_trans_status": "AT",
-      "_fuel": 27.23,
-      "_fuel_status": "OK",
-      "rank": 10,
-      "ads": [
-        {
-          "id": "ml-3901869871",
-          "title": "Toyota Prius C 2021 1.5 Hybrid",
-          "price": "$259,000",
-          "price_int": 259000,
-          "year": "2021",
-          "mileage": "75,000 Km",
-          "location": "Zapopan - Jalisco",
-          "source": "mercadolibre",
-          "link": "https://auto.mercadolibre.com.mx/MLM-3901869871-toyota-prius-c-15-hybrid-_JM#polycard_client=search-desktop&price_drop=not_apply&be_origin=backend&overlay_label=not_apply&search_layout=grid&position=24&type=item&tracking_id=58615b9f-65d6-43d3-a5fe-3dc7fffb3d7c&overlay_label_capability=not_apply&sid=search",
-          "image": "https://http2.mlstatic.com/D_Q_NP_2X_799434-MLM121364835174_122026-E-toyota-prius-c-15-hybrid.webp",
-          "transmission": "automatic",
-          "brand": "Toyota",
-          "group_id": "g-b7c6c46552",
-          "_trans_status": "AT",
-          "_fuel": 27.23,
           "_fuel_status": "OK"
         }
       ]
